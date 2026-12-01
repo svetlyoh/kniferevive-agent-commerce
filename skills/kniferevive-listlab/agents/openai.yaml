@@ -1,0 +1,4 @@
+interface:
+  display_name: "KnifeRevive ListLab"
+  short_description: "Create and edit complete ListLab listing drafts"
+  default_prompt: "Use $kniferevive-listlab to create or edit my KnifeRevive listings using the current category fields and saved policies."
